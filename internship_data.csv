@@ -1,0 +1,401 @@
+intern_id,department,enrollment_date,duration_weeks,mentor_sessions,status
+INT0001,Virtual Assistance,2025-08-10,8,4,In Progress
+INT0002,Graphic Design,2025-10-19,4,4,Completed
+INT0003,Digital Marketing,2025-12-07,6,3,In Progress
+INT0004,Virtual Assistance,2025-07-13,6,4,Completed
+INT0005,Virtual Assistance,2025-06-08,4,3,Dropped
+INT0006,Virtual Assistance,2025-06-22,8,4,Completed
+INT0007,UI/UX Design,2025-09-28,4,1,Dropped
+INT0008,Digital Marketing,2025-11-16,6,9,Completed
+INT0009,Graphic Design,2025-07-27,4,2,Dropped
+INT0010,Graphic Design,2025-09-21,4,0,Dropped
+INT0011,Web Development,2025-07-13,8,2,In Progress
+INT0012,Graphic Design,2026-01-25,4,2,Completed
+INT0013,UI/UX Design,2025-08-31,8,4,Completed
+INT0014,Data Analytics,2026-01-04,8,2,Dropped
+INT0015,Graphic Design,2025-08-24,6,4,Completed
+INT0016,Web Development,2025-12-07,8,3,Dropped
+INT0017,Graphic Design,2026-01-11,6,3,Completed
+INT0018,Web Development,2025-07-20,6,2,Completed
+INT0019,UI/UX Design,2026-01-04,4,3,Completed
+INT0020,Graphic Design,2025-09-21,6,5,Completed
+INT0021,Digital Marketing,2026-01-11,6,1,Dropped
+INT0022,UI/UX Design,2026-02-15,4,5,Completed
+INT0023,Graphic Design,2025-06-15,12,5,Completed
+INT0024,Web Development,2026-03-01,4,4,Completed
+INT0025,Digital Marketing,2025-09-14,8,5,Dropped
+INT0026,Data Analytics,2025-10-05,6,6,Completed
+INT0027,Web Development,2026-04-12,8,10,Completed
+INT0028,UI/UX Design,2025-08-31,6,2,Completed
+INT0029,Graphic Design,2025-12-21,6,6,In Progress
+INT0030,Content Writing,2026-04-26,6,6,Completed
+INT0031,Web Development,2025-07-06,8,3,Completed
+INT0032,Data Analytics,2025-10-19,12,4,Completed
+INT0033,Data Analytics,2026-01-04,4,5,Completed
+INT0034,Virtual Assistance,2025-11-23,4,6,Dropped
+INT0035,Data Analytics,2026-02-01,6,1,Dropped
+INT0036,Data Analytics,2025-09-07,4,2,Completed
+INT0037,Digital Marketing,2026-03-15,6,6,Dropped
+INT0038,UI/UX Design,2025-12-21,6,6,Completed
+INT0039,Virtual Assistance,2025-10-05,4,3,Completed
+INT0040,Virtual Assistance,2025-07-27,4,1,Dropped
+INT0041,Data Analytics,2026-03-01,4,3,In Progress
+INT0042,Data Analytics,2026-02-08,12,5,Completed
+INT0043,Content Writing,2026-04-12,4,1,In Progress
+INT0044,Content Writing,2025-12-21,6,3,Completed
+INT0045,Digital Marketing,2025-10-05,6,2,Completed
+INT0046,Data Analytics,2026-03-22,6,9,Dropped
+INT0047,Web Development,2026-04-12,8,3,Completed
+INT0048,Web Development,2025-07-13,6,5,Completed
+INT0049,Content Writing,2026-02-01,4,2,Completed
+INT0050,Data Analytics,2026-01-04,6,3,Completed
+INT0051,UI/UX Design,2025-10-12,6,4,Dropped
+INT0052,UI/UX Design,2026-03-08,4,1,Dropped
+INT0053,Data Analytics,2025-10-19,4,6,Completed
+INT0054,Virtual Assistance,2026-01-25,8,4,In Progress
+INT0055,Web Development,2025-11-30,8,7,Dropped
+INT0056,Content Writing,2026-02-01,6,6,Completed
+INT0057,Virtual Assistance,2026-04-05,6,4,Completed
+INT0058,Graphic Design,2025-11-16,6,7,Dropped
+INT0059,UI/UX Design,2025-10-19,6,4,In Progress
+INT0060,Content Writing,2025-08-31,4,2,Completed
+INT0061,Data Analytics,2026-01-04,6,3,Completed
+INT0062,UI/UX Design,2025-12-07,6,3,Completed
+INT0063,Data Analytics,2025-07-27,4,1,Completed
+INT0064,Graphic Design,2025-07-06,6,2,In Progress
+INT0065,HR,2026-01-11,6,4,Dropped
+INT0066,Digital Marketing,2026-01-25,12,6,Completed
+INT0067,Content Writing,2026-04-05,4,10,Completed
+INT0068,UI/UX Design,2026-02-22,8,2,Dropped
+INT0069,Digital Marketing,2025-09-21,6,4,Completed
+INT0070,Virtual Assistance,2026-01-18,6,9,Completed
+INT0071,UI/UX Design,2025-06-29,6,8,In Progress
+INT0072,Content Writing,2025-09-14,4,4,Completed
+INT0073,UI/UX Design,2025-10-05,8,6,Dropped
+INT0074,Digital Marketing,2025-06-01,4,1,Completed
+INT0075,Graphic Design,2026-04-19,4,3,Completed
+INT0076,Virtual Assistance,2026-02-01,6,2,Dropped
+INT0077,Data Analytics,2025-07-13,6,7,Completed
+INT0078,Virtual Assistance,2025-09-07,6,3,Completed
+INT0079,Virtual Assistance,2026-02-22,6,1,Completed
+INT0080,UI/UX Design,2026-04-19,4,5,Completed
+INT0081,Virtual Assistance,2025-07-06,8,2,In Progress
+INT0082,HR,2025-07-06,6,4,Completed
+INT0083,HR,2025-07-27,4,2,Completed
+INT0084,Web Development,2025-12-21,4,5,Completed
+INT0085,Web Development,2025-10-12,8,7,Completed
+INT0086,Virtual Assistance,2025-06-15,8,4,Completed
+INT0087,Digital Marketing,2026-02-08,6,4,Completed
+INT0088,Data Analytics,2025-08-10,6,6,In Progress
+INT0089,Graphic Design,2025-12-21,6,5,Dropped
+INT0090,Content Writing,2025-08-31,8,6,Dropped
+INT0091,Content Writing,2026-03-01,4,5,Completed
+INT0092,Virtual Assistance,2025-12-21,4,5,In Progress
+INT0093,Graphic Design,2025-06-08,12,4,Dropped
+INT0094,Web Development,2025-09-07,8,3,Dropped
+INT0095,Content Writing,2026-02-01,6,2,Completed
+INT0096,Web Development,2026-03-22,6,5,Completed
+INT0097,Content Writing,2026-03-29,4,3,Completed
+INT0098,Graphic Design,2025-12-07,8,1,Completed
+INT0099,Data Analytics,2025-06-01,6,7,Dropped
+INT0100,Virtual Assistance,2026-01-25,4,5,Completed
+INT0101,Data Analytics,2025-11-09,8,5,Completed
+INT0102,Graphic Design,2025-10-19,6,4,Completed
+INT0103,Data Analytics,2026-03-01,12,2,Completed
+INT0104,Data Analytics,2025-12-14,4,5,Completed
+INT0105,HR,2025-06-22,6,5,Completed
+INT0106,Content Writing,2025-06-15,4,9,Completed
+INT0107,Web Development,2025-09-14,6,9,Completed
+INT0108,Content Writing,2025-08-03,4,2,Completed
+INT0109,Virtual Assistance,2025-06-08,8,6,Completed
+INT0110,Virtual Assistance,2025-10-26,4,4,Dropped
+INT0111,Data Analytics,2025-08-31,8,4,Dropped
+INT0112,Digital Marketing,2026-04-05,6,4,Completed
+INT0113,Content Writing,2025-09-21,4,3,Completed
+INT0114,UI/UX Design,2025-10-19,8,1,Completed
+INT0115,Virtual Assistance,2025-12-07,8,5,Dropped
+INT0116,UI/UX Design,2026-02-01,4,2,Dropped
+INT0117,Content Writing,2026-01-18,6,4,Completed
+INT0118,HR,2025-10-12,12,2,Completed
+INT0119,Graphic Design,2025-07-27,4,4,Completed
+INT0120,Data Analytics,2026-01-18,6,6,Completed
+INT0121,Content Writing,2025-09-14,4,4,Dropped
+INT0122,HR,2025-11-23,6,7,Completed
+INT0123,Digital Marketing,2025-07-13,6,4,Completed
+INT0124,HR,2026-01-25,4,3,Completed
+INT0125,Digital Marketing,2025-11-02,6,6,Completed
+INT0126,Virtual Assistance,2026-01-18,8,7,Completed
+INT0127,Virtual Assistance,2025-12-14,4,3,Dropped
+INT0128,Content Writing,2026-02-22,4,4,Completed
+INT0129,Data Analytics,2025-06-22,4,2,Dropped
+INT0130,Content Writing,2026-04-12,4,0,Completed
+INT0131,Virtual Assistance,2025-07-06,6,4,In Progress
+INT0132,Virtual Assistance,2025-10-12,12,4,In Progress
+INT0133,UI/UX Design,2025-06-15,6,3,Dropped
+INT0134,Content Writing,2026-01-04,4,8,Completed
+INT0135,Content Writing,2026-03-08,4,3,Completed
+INT0136,Web Development,2025-09-07,4,7,Completed
+INT0137,Web Development,2025-08-24,8,2,In Progress
+INT0138,Content Writing,2026-04-05,8,6,Completed
+INT0139,HR,2026-03-22,8,9,In Progress
+INT0140,Data Analytics,2026-02-01,4,4,Completed
+INT0141,Content Writing,2026-01-04,6,0,Completed
+INT0142,Web Development,2025-12-21,12,5,Completed
+INT0143,Data Analytics,2025-06-22,12,5,Completed
+INT0144,Data Analytics,2025-09-28,8,3,Dropped
+INT0145,HR,2026-01-11,8,4,Completed
+INT0146,Virtual Assistance,2026-01-18,8,1,Completed
+INT0147,Content Writing,2026-01-04,12,4,Completed
+INT0148,UI/UX Design,2025-12-14,4,3,In Progress
+INT0149,HR,2026-01-25,8,6,Completed
+INT0150,Data Analytics,2025-12-14,8,4,Dropped
+INT0151,Virtual Assistance,2025-12-14,6,1,Completed
+INT0152,Content Writing,2025-07-13,12,3,Completed
+INT0153,Graphic Design,2025-06-08,4,3,Dropped
+INT0154,Web Development,2026-02-15,12,4,Completed
+INT0155,Content Writing,2026-04-12,8,5,Completed
+INT0156,HR,2026-01-11,6,4,Completed
+INT0157,Content Writing,2025-09-07,4,5,Completed
+INT0158,Virtual Assistance,2025-08-17,8,6,Dropped
+INT0159,Digital Marketing,2026-03-15,6,8,Completed
+INT0160,Digital Marketing,2026-04-12,4,3,Completed
+INT0161,HR,2025-07-06,8,2,Dropped
+INT0162,UI/UX Design,2025-12-14,4,3,Completed
+INT0163,Virtual Assistance,2025-10-12,4,6,Completed
+INT0164,Digital Marketing,2025-08-17,8,7,Completed
+INT0165,Digital Marketing,2026-03-29,6,4,Completed
+INT0166,Digital Marketing,2025-06-08,4,6,Completed
+INT0167,Data Analytics,2026-04-05,6,5,Completed
+INT0168,Virtual Assistance,2025-08-03,4,1,Completed
+INT0169,Graphic Design,2025-10-12,8,4,Completed
+INT0170,Web Development,2025-08-31,8,7,Completed
+INT0171,Virtual Assistance,2026-02-08,4,2,In Progress
+INT0172,Content Writing,2025-11-16,4,5,Completed
+INT0173,Data Analytics,2026-04-05,6,4,Completed
+INT0174,Digital Marketing,2025-06-29,4,4,In Progress
+INT0175,Virtual Assistance,2025-07-20,8,7,Dropped
+INT0176,Graphic Design,2025-12-07,8,4,Completed
+INT0177,HR,2026-02-15,4,8,Completed
+INT0178,Digital Marketing,2025-09-07,8,5,Completed
+INT0179,Digital Marketing,2026-03-29,6,4,Completed
+INT0180,Web Development,2025-12-14,6,6,Completed
+INT0181,Graphic Design,2026-04-12,4,4,Completed
+INT0182,Web Development,2025-09-07,6,5,Completed
+INT0183,Content Writing,2026-04-12,6,2,Completed
+INT0184,Virtual Assistance,2025-08-24,6,3,Completed
+INT0185,Data Analytics,2026-03-15,6,3,Completed
+INT0186,HR,2026-03-15,12,3,Completed
+INT0187,Content Writing,2026-03-15,6,5,Dropped
+INT0188,HR,2025-06-29,6,7,Completed
+INT0189,Web Development,2026-01-25,8,3,Dropped
+INT0190,HR,2025-11-16,6,2,In Progress
+INT0191,Web Development,2025-11-09,6,4,Completed
+INT0192,Web Development,2026-01-11,6,6,Completed
+INT0193,Data Analytics,2026-01-04,6,3,Completed
+INT0194,UI/UX Design,2025-06-08,6,3,In Progress
+INT0195,Digital Marketing,2025-06-29,6,4,Completed
+INT0196,Virtual Assistance,2025-09-14,8,4,Dropped
+INT0197,Graphic Design,2025-10-12,6,3,In Progress
+INT0198,Graphic Design,2025-07-20,4,2,Dropped
+INT0199,Data Analytics,2026-02-01,6,2,Completed
+INT0200,Digital Marketing,2025-06-15,4,3,Completed
+INT0201,Virtual Assistance,2025-08-17,12,5,In Progress
+INT0202,Digital Marketing,2025-08-31,6,5,Completed
+INT0203,Content Writing,2025-06-08,4,4,Completed
+INT0204,UI/UX Design,2025-08-24,4,6,Completed
+INT0205,HR,2025-08-17,6,2,In Progress
+INT0206,HR,2026-03-22,6,4,Completed
+INT0207,Graphic Design,2025-08-10,6,3,Dropped
+INT0208,Virtual Assistance,2026-04-12,8,3,Completed
+INT0209,HR,2025-12-14,8,4,Completed
+INT0210,Graphic Design,2025-07-13,8,6,Completed
+INT0211,UI/UX Design,2026-02-15,12,2,Completed
+INT0212,Digital Marketing,2026-02-08,8,5,In Progress
+INT0213,Graphic Design,2025-06-22,6,4,Dropped
+INT0214,HR,2025-07-27,8,7,In Progress
+INT0215,Digital Marketing,2026-03-01,6,2,Completed
+INT0216,Web Development,2026-04-05,6,4,Completed
+INT0217,HR,2025-11-02,12,2,Dropped
+INT0218,Content Writing,2025-10-12,8,1,Dropped
+INT0219,Digital Marketing,2025-08-03,6,8,Completed
+INT0220,HR,2026-02-01,6,5,Completed
+INT0221,UI/UX Design,2025-11-30,4,4,In Progress
+INT0222,UI/UX Design,2025-09-21,6,4,In Progress
+INT0223,Virtual Assistance,2025-12-21,4,3,In Progress
+INT0224,Graphic Design,2025-10-19,4,8,In Progress
+INT0225,UI/UX Design,2025-09-28,8,6,Completed
+INT0226,Content Writing,2025-06-15,8,6,Completed
+INT0227,Web Development,2025-09-14,4,4,Dropped
+INT0228,Graphic Design,2025-08-03,8,4,Dropped
+INT0229,UI/UX Design,2025-11-23,6,4,Dropped
+INT0230,Graphic Design,2025-07-06,8,4,Dropped
+INT0231,Content Writing,2026-02-15,4,4,Completed
+INT0232,HR,2026-04-05,4,1,Completed
+INT0233,Virtual Assistance,2025-06-22,8,3,Completed
+INT0234,HR,2025-10-26,8,4,Dropped
+INT0235,Graphic Design,2026-01-11,8,5,Completed
+INT0236,Graphic Design,2025-10-12,4,5,Dropped
+INT0237,Web Development,2026-03-22,8,7,Completed
+INT0238,UI/UX Design,2025-06-29,6,5,Dropped
+INT0239,Content Writing,2026-02-22,6,4,Completed
+INT0240,Data Analytics,2026-03-08,8,0,Completed
+INT0241,Graphic Design,2025-11-09,4,3,Completed
+INT0242,UI/UX Design,2025-11-16,4,5,Dropped
+INT0243,Graphic Design,2025-10-19,4,3,Completed
+INT0244,Data Analytics,2025-08-10,8,2,In Progress
+INT0245,Virtual Assistance,2025-11-02,8,6,Completed
+INT0246,HR,2025-06-22,4,4,Completed
+INT0247,Data Analytics,2025-10-26,8,5,Completed
+INT0248,Digital Marketing,2026-04-26,4,6,Completed
+INT0249,Virtual Assistance,2026-01-04,6,3,Completed
+INT0250,Graphic Design,2026-03-01,6,2,In Progress
+INT0251,UI/UX Design,2025-06-15,4,6,Dropped
+INT0252,Data Analytics,2025-06-29,6,4,In Progress
+INT0253,HR,2025-07-20,4,3,Dropped
+INT0254,Virtual Assistance,2026-04-05,4,5,In Progress
+INT0255,Digital Marketing,2025-07-20,4,2,In Progress
+INT0256,Graphic Design,2025-09-14,8,5,In Progress
+INT0257,Content Writing,2025-11-30,12,5,Dropped
+INT0258,Web Development,2025-12-14,6,4,Completed
+INT0259,UI/UX Design,2026-01-18,6,5,Dropped
+INT0260,Graphic Design,2025-10-19,4,3,Completed
+INT0261,Digital Marketing,2025-10-12,4,8,Completed
+INT0262,Digital Marketing,2025-07-27,4,2,Completed
+INT0263,Data Analytics,2026-01-25,8,5,Dropped
+INT0264,Content Writing,2026-04-12,8,9,Completed
+INT0265,Graphic Design,2026-03-01,6,4,Dropped
+INT0266,Digital Marketing,2025-10-05,12,8,Dropped
+INT0267,UI/UX Design,2025-09-21,4,1,Completed
+INT0268,HR,2026-03-08,6,2,Completed
+INT0269,UI/UX Design,2025-10-26,6,3,In Progress
+INT0270,Virtual Assistance,2026-04-12,6,4,Dropped
+INT0271,Virtual Assistance,2025-07-27,8,4,Dropped
+INT0272,Data Analytics,2026-03-01,4,2,Completed
+INT0273,Graphic Design,2025-10-26,6,2,Completed
+INT0274,Web Development,2025-08-17,6,4,Completed
+INT0275,UI/UX Design,2025-10-26,4,4,Completed
+INT0276,Data Analytics,2026-01-25,4,5,Completed
+INT0277,Web Development,2025-07-20,6,4,Completed
+INT0278,Graphic Design,2026-03-08,4,3,Completed
+INT0279,Content Writing,2025-08-10,4,4,Completed
+INT0280,Web Development,2026-04-05,4,4,Completed
+INT0281,HR,2025-12-21,4,4,Completed
+INT0282,Virtual Assistance,2026-04-19,4,5,Completed
+INT0283,Graphic Design,2025-08-10,12,5,Completed
+INT0284,UI/UX Design,2025-09-14,6,6,In Progress
+INT0285,Digital Marketing,2025-10-19,4,4,Dropped
+INT0286,Virtual Assistance,2025-12-21,4,7,Completed
+INT0287,Digital Marketing,2026-01-04,6,4,Completed
+INT0288,Data Analytics,2025-07-13,4,3,Completed
+INT0289,HR,2026-04-19,8,4,Completed
+INT0290,UI/UX Design,2025-12-28,6,5,Completed
+INT0291,Content Writing,2025-11-23,12,3,Completed
+INT0292,UI/UX Design,2025-12-21,12,3,Completed
+INT0293,Digital Marketing,2026-04-05,4,8,In Progress
+INT0294,UI/UX Design,2026-03-15,6,5,Dropped
+INT0295,Content Writing,2026-03-29,4,2,Dropped
+INT0296,Graphic Design,2025-09-21,4,4,Completed
+INT0297,Digital Marketing,2025-09-21,6,4,Dropped
+INT0298,UI/UX Design,2025-09-21,4,7,Completed
+INT0299,Data Analytics,2026-02-01,8,6,Completed
+INT0300,Data Analytics,2026-04-19,6,7,Completed
+INT0301,Graphic Design,2025-09-21,8,3,Dropped
+INT0302,HR,2026-04-19,4,2,Completed
+INT0303,Virtual Assistance,2025-10-19,8,4,Completed
+INT0304,Digital Marketing,2025-12-21,4,6,Completed
+INT0305,Data Analytics,2025-07-20,4,2,Dropped
+INT0306,HR,2025-06-22,8,5,Completed
+INT0307,UI/UX Design,2025-10-05,4,4,Completed
+INT0308,HR,2025-06-08,8,3,Completed
+INT0309,Content Writing,2025-11-30,8,4,Completed
+INT0310,Virtual Assistance,2025-09-21,6,6,Dropped
+INT0311,HR,2025-08-31,6,3,Completed
+INT0312,UI/UX Design,2025-12-28,8,5,Completed
+INT0313,Digital Marketing,2025-12-14,8,3,Completed
+INT0314,HR,2025-12-07,6,5,Completed
+INT0315,Data Analytics,2025-11-02,4,9,Completed
+INT0316,Data Analytics,2026-02-08,12,4,In Progress
+INT0317,Graphic Design,2026-04-26,4,6,Completed
+INT0318,HR,2025-07-13,6,3,Dropped
+INT0319,Digital Marketing,2025-07-27,6,8,Completed
+INT0320,Virtual Assistance,2025-06-01,4,4,In Progress
+INT0321,Graphic Design,2025-08-24,4,5,Completed
+INT0322,HR,2026-02-15,8,3,Completed
+INT0323,UI/UX Design,2025-06-01,4,3,Completed
+INT0324,Graphic Design,2026-03-15,4,3,Dropped
+INT0325,UI/UX Design,2025-07-13,6,3,Completed
+INT0326,UI/UX Design,2026-04-05,6,8,Completed
+INT0327,Graphic Design,2026-03-29,8,4,Completed
+INT0328,Digital Marketing,2025-11-23,12,6,Completed
+INT0329,Digital Marketing,2025-08-10,8,6,Completed
+INT0330,Data Analytics,2026-04-12,12,3,Completed
+INT0331,Data Analytics,2026-01-11,12,2,In Progress
+INT0332,Web Development,2025-12-28,8,7,Completed
+INT0333,UI/UX Design,2026-03-29,8,6,In Progress
+INT0334,HR,2025-09-28,6,5,Completed
+INT0335,Virtual Assistance,2025-07-06,4,0,Completed
+INT0336,Web Development,2025-12-21,8,8,Completed
+INT0337,Virtual Assistance,2026-03-15,8,9,Completed
+INT0338,Digital Marketing,2026-04-05,6,4,Completed
+INT0339,Data Analytics,2025-12-21,4,6,Dropped
+INT0340,Data Analytics,2025-06-01,6,5,Completed
+INT0341,Digital Marketing,2025-06-29,8,3,Completed
+INT0342,Data Analytics,2025-08-17,4,5,Completed
+INT0343,Web Development,2025-07-20,4,8,Completed
+INT0344,Web Development,2025-09-07,6,2,In Progress
+INT0345,Data Analytics,2025-11-02,6,6,Completed
+INT0346,Graphic Design,2026-03-08,6,1,Completed
+INT0347,Data Analytics,2025-10-19,4,3,Completed
+INT0348,Web Development,2025-08-17,8,1,Completed
+INT0349,Virtual Assistance,2026-04-26,6,6,In Progress
+INT0350,UI/UX Design,2025-09-14,6,3,Completed
+INT0351,Virtual Assistance,2025-07-27,8,1,Completed
+INT0352,HR,2025-06-01,4,5,Completed
+INT0353,Web Development,2025-12-14,6,10,Completed
+INT0354,UI/UX Design,2026-01-04,4,8,Completed
+INT0355,Graphic Design,2026-01-11,6,2,In Progress
+INT0356,Content Writing,2025-09-14,4,6,Completed
+INT0357,Content Writing,2025-10-26,12,7,Completed
+INT0358,Content Writing,2026-01-11,4,6,Completed
+INT0359,UI/UX Design,2026-01-11,6,5,Completed
+INT0360,HR,2026-02-22,4,2,In Progress
+INT0361,Content Writing,2025-08-03,8,6,Dropped
+INT0362,HR,2026-03-08,4,3,Dropped
+INT0363,Digital Marketing,2025-06-15,6,2,Completed
+INT0364,Data Analytics,2026-04-19,8,5,In Progress
+INT0365,Web Development,2026-01-18,6,3,Dropped
+INT0366,UI/UX Design,2025-12-14,4,5,Completed
+INT0367,Web Development,2026-01-18,4,5,Completed
+INT0368,Content Writing,2025-06-22,6,0,In Progress
+INT0369,Data Analytics,2025-11-30,6,6,Completed
+INT0370,Web Development,2025-10-05,8,5,Completed
+INT0371,Data Analytics,2026-04-19,6,5,Completed
+INT0372,Data Analytics,2025-06-15,4,2,Completed
+INT0373,Data Analytics,2025-08-03,8,7,Completed
+INT0374,Virtual Assistance,2025-07-27,8,2,Completed
+INT0375,Web Development,2026-03-22,6,6,Completed
+INT0376,UI/UX Design,2026-01-18,6,3,Completed
+INT0377,HR,2025-07-13,6,1,Completed
+INT0378,UI/UX Design,2025-06-01,4,3,In Progress
+INT0379,Content Writing,2025-10-19,4,1,Dropped
+INT0380,Web Development,2025-11-30,8,3,Completed
+INT0381,Virtual Assistance,2026-01-04,4,4,Dropped
+INT0382,UI/UX Design,2026-04-05,6,4,Completed
+INT0383,UI/UX Design,2025-07-27,6,5,Completed
+INT0384,Content Writing,2025-12-21,6,7,Completed
+INT0385,Data Analytics,2026-01-18,4,5,Completed
+INT0386,Graphic Design,2025-09-07,4,2,Dropped
+INT0387,HR,2026-01-18,6,6,Completed
+INT0388,UI/UX Design,2025-12-14,6,2,Completed
+INT0389,HR,2026-02-22,8,3,Completed
+INT0390,Data Analytics,2025-06-01,6,8,Completed
+INT0391,UI/UX Design,2025-06-08,8,4,Completed
+INT0392,Virtual Assistance,2026-01-04,6,4,Completed
+INT0393,UI/UX Design,2025-06-08,6,4,Completed
+INT0394,UI/UX Design,2026-03-01,6,4,Completed
+INT0395,UI/UX Design,2025-12-28,6,1,Dropped
+INT0396,Web Development,2025-09-07,6,4,Completed
+INT0397,Graphic Design,2026-03-29,8,6,Dropped
+INT0398,Virtual Assistance,2025-12-28,8,3,Dropped
+INT0399,HR,2026-03-01,8,6,Completed
+INT0400,HR,2025-11-23,6,6,Completed
